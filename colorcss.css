@@ -1,0 +1,23 @@
+body{
+    background-color: #00f245;
+}
+#p1{
+    color: tomato;
+}
+#p2{
+    color: rgb(244, 150, 0);
+}
+#p3{
+    color: rgb(255, 0, 0);
+
+}
+#p4{
+    color: rgb(64, 58, 58);
+}
+
+p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.5em;
+    font-weight: lighter;
+    color: blueviolet;
+}

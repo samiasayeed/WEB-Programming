@@ -1,0 +1,12 @@
+div{
+    background-color: antiquewhite;
+    width: 40vw;
+    height:40vh;
+    display: inline;
+}
+span{
+    background-color: pink;
+    width: 40vw;
+    height:40vh;
+    display: inline-block;
+}

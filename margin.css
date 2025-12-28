@@ -1,0 +1,19 @@
+body{
+    margin: 0px;
+}
+.box{
+    border-radius: 2px;
+   border: solid;
+   font-size: 1em;
+   width: 40vw;
+   height: 40vh;
+   margin: 40px;
+}
+#box1{
+    background-color: rgb(201, 125, 250);
+    margin-bottom: 50px;
+}
+#box2{
+    background-color: rgb(92, 235, 10);
+    margin-left: auto;
+}
